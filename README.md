@@ -160,7 +160,4 @@ scripts/   Vercel build, OR-Tools installer
 - Weather, river and disaster feeds are real and live unless simulation mode is selected.
 - Orders are simulated (`dry_run: true`), and vehicles follow a simulated GPS track.
 
-MIT licensed.
-
-
-Test PR for AI reviewer
+tesr pr for ai review.
